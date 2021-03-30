@@ -12,7 +12,7 @@ Enter Code: + 1 1
 Time: <0ms
 Result: 2
 ```
-In AVBEEL, functions run from left to right, so `*` is triggered before `-`. The following statement means: The product of 2 and 3, minus 1.
+In AVBEEL, functions run from right to left, so `*` is triggered before `-`. The following statement means: The product of 2 and 3, minus 1.
 
 `- * 2 3 1` ==-> `- (* 2 3) 1` -> `- 6 1` -> `5` (parentheses added for clarity)
 
